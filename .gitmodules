@@ -1,0 +1,8 @@
+[submodule "components/nix-board-esp-idf"]
+	path = components/nix-board-esp-idf
+	url = https://github.com/Nixy4/nix-board-esp-idf.git
+	branch = main
+[submodule "components/nix-wrapper-esp-idf"]
+	path = components/nix-wrapper-esp-idf
+	url = https://github.com/Nixy4/nix-wrapper-esp-idf.git
+	branch = main
