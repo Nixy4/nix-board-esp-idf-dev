@@ -5,9 +5,7 @@ dependencies:
   lvgl/lvgl: "9.5.0"
   # 板级 BSP 组件（依赖 wrapper）
   nix-board-esp-idf:
-    git: https://github.com/Nixy4/nix-board-esp-idf.git
-    version: v0.1.0
+    path: ../components/nix-board-esp-idf
   # 底层 HAL/中间件/设备封装层（显式声明，与 board 传递依赖一致）
   nix-wrapper-esp-idf:
-    git: https://github.com/Nixy4/nix-wrapper-esp-idf.git
-    version: v0.2.0
+    path: ../components/nix-wrapper-esp-idf
