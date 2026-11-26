@@ -1,0 +1,13 @@
+dependencies:
+  idf: ">=5.5.1"
+  # 锁定 lvgl 版本：9.6.0 起 LV_MEM_SIZE_KILOBYTES / LV_ASSERT_HANDLER_INCLUDE
+  # 触发 -Werror=cpp 弃用告警，与当前 esp_lvgl_port v2 不兼容。
+  lvgl/lvgl: "9.5.0"
+  # 板级 BSP 组件（依赖 wrapper）
+  nix-board-esp-idf:
+    git: https://github.com/Nixy4/nix-board-esp-idf.git
+    version: v0.1.0
+  # 底层 HAL/中间件/设备封装层（显式声明，与 board 传递依赖一致）
+  nix-wrapper-esp-idf:
+    git: https://github.com/Nixy4/nix-wrapper-esp-idf.git
+    version: v0.2.0
