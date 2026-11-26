@@ -1,5 +1,12 @@
 {
     "idf.currentSetup": "/home/nix/.espressif/v6.0.1/esp-idf",
     "idf.port": "/dev/ttyACM0",
-    "idf.flashType": "UART"
+    "idf.flashType": "UART",
+    // 组件是独立 git 仓库，位于 components/ 下（相对工作区深度 2）。
+    // VS Code 默认只扫描 1 层，需放宽深度并显式列出，源码管理面板才会显示它们的改动。
+    "git.repositoryScanMaxDepth": 2,
+    "git.scanRepositories": [
+        "components/nix-board-esp-idf",
+        "components/nix-wrapper-esp-idf"
+    ]
 }
