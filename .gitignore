@@ -4,3 +4,6 @@ sdkconfig.old
 dependencies.lock
 managed_components/
 # components/
+
+# 本地参考代码（第三方仓库，仅用于查看，不纳入版本管理）
+.reference/
