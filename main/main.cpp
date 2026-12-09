@@ -8,8 +8,8 @@
 #include <freertos/FreeRTOS.h>
 #include <freertos/task.h>
 
-#include "local/logger.hpp"
-#include "local/freertos.hpp"
+#include "core/logger.hpp"
+#include "core/freertos.hpp"
 #include "board/lilygo/t-lora-pager.hpp"
 
 using namespace wrapper;
